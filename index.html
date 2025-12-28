@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Text Encryption App</title>
+
+    <!-- CryptoJS Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>🔐 Text Encryption & Decryption</h2>
+
+        <label>Enter Text</label>
+        <textarea id="plainText" placeholder="Enter text here..."></textarea>
+
+        <label>Secret Key</label>
+        <input type="password" id="secretKey" placeholder="Enter secret key">
+
+        <div class="buttons">
+            <button onclick="encryptText()">Encrypt</button>
+            <button onclick="decryptText()">Decrypt</button>
+        </div>
+
+        <label>Result</label>
+        <textarea id="result" placeholder="Encrypted / Decrypted text"></textarea>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="encryption.js"></script>
+
+</body>
+</html>
